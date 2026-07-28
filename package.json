@@ -1,0 +1,27 @@
+{
+  "name": "com.andreleandrodev.miprefabspainter",
+  "displayName": "Mi Prefabs Painter",
+  "version": "1.1.0",
+  "unity": "6000.3",
+  "description": "Editor-only tool that paints prefabs onto the surface you are looking at in the Scene view, snapping and rotating every instance to the face it lands on.",
+  "author": {
+    "name": "Andre Leandro",
+    "url": "https://github.com/innocentmiau",
+    "email": "andreleandro.dev@gmail.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/innocentmiau/MiPrefabsPainter.git"
+  },
+  "license": "MIT",
+  "keywords": [
+    "prefab",
+    "painter",
+    "level-design",
+    "editor",
+    "tool"
+  ],
+  "documentationUrl": "https://github.com/innocentmiau/MiPrefabsPainter#readme",
+  "changelogUrl": "https://github.com/innocentmiau/MiPrefabsPainter/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/innocentmiau/MiPrefabsPainter/blob/main/LICENSE.md"
+}
