@@ -5,6 +5,8 @@ at in the Scene view. Every instance is snapped to the point under the cursor an
 rotated to the face it landed on, so props stand correctly on floors, walls,
 ramps and ceilings without any manual rotation.
 
+![Painting foliage across a terrain](https://raw.githubusercontent.com/innocentmiau/MiPrefabsPainter/media/images/paintfoliage_densegrid.png)
+
 - Paint on colliders, with a raw `MeshFilter` fallback for geometry that has none
 - Instances align to the hit face, with a blend slider between world up and the face normal
 - Click to place, or hold and drag to lay down an evenly spaced stroke
@@ -74,6 +76,9 @@ Alternatively, add it directly to your project's `Packages/manifest.json`:
 7. Hold **Ctrl** (**Cmd** on macOS) to erase, or switch to the **Erase** mode
    button to keep the eraser active.
 
+![The Mi Prefabs Painter window](https://raw.githubusercontent.com/innocentmiau/MiPrefabsPainter/media/images/window.png)
+_The palette, the brush name at the top, and the option sections below it._
+
 ### Modes
 
 | Mode | What a click does |
@@ -88,6 +93,13 @@ to the selection instead. **Paint On Drag** and **Stroke Spacing** apply to
 painting only, so sweeping the eraser, the selector or the replacer always works.
 
 Every placement and erase is a normal undo step.
+
+|     Type      |                                                           Example                                                           |
+|:-------------:|:---------------------------------------------------------------------------------------------------------------------------:|
+| Holding Paint | <img src="https://raw.githubusercontent.com/innocentmiau/MiPrefabsPainter/media/images/paintbrush_holding.png" width="380"> |
+| After Paint |  <img src="https://raw.githubusercontent.com/innocentmiau/MiPrefabsPainter/media/images/paintbrush_after.png" width="380">  |
+| Holding Erase | <img src="https://raw.githubusercontent.com/innocentmiau/MiPrefabsPainter/media/images/erasebrush_holding.png" width="380"> |
+| After Erase | <img src="https://raw.githubusercontent.com/innocentmiau/MiPrefabsPainter/media/images/erasebrush_after.png" width="380"> |
 
 ## Brushes
 
